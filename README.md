@@ -28,7 +28,7 @@ pip install openai   # only needed for option 4
 
 #Afreedi
 #Devkannan
-#Krishnajitrh
+#Krishnajith
 #Amarjith
 #Suryadev
 #Vishal
